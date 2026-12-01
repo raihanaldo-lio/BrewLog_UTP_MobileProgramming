@@ -1,0 +1,37 @@
+name: brewlog
+description: BREWLOG - a personal coffee discovery platform and coffee journal, built with Flutter Web.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  # Flutter 3.29+ (Dart 3.7+) recommended; 3.27+ also works (FilledButton.iconAlignment needs 3.28).
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+  # Declarative routing with real browser URLs (refresh / back button work)
+  go_router: '>=14.0.0 <18.0.0'
+  # Public API requests (web-safe, no dart:io)
+  http: ^1.2.2
+  # Local persistence (browser localStorage on Flutter Web)
+  shared_preferences: ^2.3.2
+  # Playfair Display + DM Sans
+  google_fonts: ^6.2.1
+  # Photo picking (web file chooser)
+  image_picker: ^1.1.2
+  # Pure-Dart image resize/compress so photos fit in localStorage
+  image: ^4.2.0
+  # SHA-256 for hashing the local account password (pure Dart, web-safe)
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: '>=4.0.0 <7.0.0'
+
+flutter:
+  uses-material-design: true

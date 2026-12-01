@@ -1,0 +1,13 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Newer Flutter SDKs flag `package:flutter/material.dart` as deprecated in
+    # favour of a split-out Material package. It still works on every Flutter
+    # version, so this informational notice is silenced.
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    avoid_print: true
+    use_build_context_synchronously: true
